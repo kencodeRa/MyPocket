@@ -1,6 +1,6 @@
 # AGENTS.md
 
-A [Hono](https://hono.dev) app running on Bun. The Hono app is `src/index.ts` (default export); Bun serves it directly.
+A [Hono](https://hono.dev) app running on Bun. The Hono app is `src/routes.ts` (default export); Bun serves it directly.
 
 ## Run
 

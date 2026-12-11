@@ -1,22 +1,22 @@
 import { useState, type ComponentProps } from "react"
 import { useNavigate } from "@tanstack/react-router"
 import * as z from "zod"
-import { Button } from "../../packages/ui/components/ui/button"
+import { Button } from "@mypocket/ui/components/button"
 import {
     Card,
     CardContent,
     CardDescription,
     CardHeader,
     CardTitle,
-} from "../../packages/ui/components/ui/card"
+} from "@mypocket/ui/components/card"
 import {
     Field,
     FieldDescription,
     FieldError,
     FieldGroup,
     FieldLabel,
-} from "../../packages/ui/components/ui/field"
-import { Input } from "../../packages/ui/components/ui/input"
+} from "@mypocket/ui/components/field"
+import { Input } from "@mypocket/ui/components/input"
 
 const schema = z.object({
     email: z.email("Enter a valid email address"),

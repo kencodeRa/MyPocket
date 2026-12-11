@@ -1,5 +1,5 @@
 {
-  "name": "api",
+  "name": "@mypocket/api",
   "scripts": {
     "dev": "bun run --hot src/routes.ts"
   },
